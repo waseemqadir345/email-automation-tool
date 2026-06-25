@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Email Automation Tool</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Arial, sans-serif; }
+  body {
+    width: 1200px; height: 800px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    display: flex; flex-direction: column;
+    justify-content: center; align-items: center;
+    color: #fff; padding: 60px;
+  }
+  .badge {
+    background: rgba(255,255,255,0.2); padding: 10px 24px;
+    border-radius: 50px; font-size: 18px; letter-spacing: 2px;
+    margin-bottom: 30px; text-transform: uppercase;
+  }
+  h1 { font-size: 64px; font-weight: 800; text-align: center; margin-bottom: 20px; line-height: 1.1; }
+  .subtitle { font-size: 26px; opacity: 0.9; text-align: center; margin-bottom: 50px; max-width: 800px; }
+  .features { display: flex; gap: 24px; margin-bottom: 50px; flex-wrap: wrap; justify-content: center; }
+  .feature {
+    background: rgba(255,255,255,0.15); backdrop-filter: blur(10px);
+    padding: 28px 32px; border-radius: 16px; text-align: center;
+    border: 1px solid rgba(255,255,255,0.2); min-width: 200px;
+  }
+  .feature .icon { font-size: 44px; margin-bottom: 14px; }
+  .feature .title { font-size: 20px; font-weight: 700; margin-bottom: 6px; }
+  .feature .desc { font-size: 15px; opacity: 0.85; }
+  .tech { display: flex; gap: 14px; }
+  .tech span {
+    background: #fff; color: #764ba2; padding: 10px 24px;
+    border-radius: 50px; font-weight: 700; font-size: 17px;
+  }
+</style>
+</head>
+<body>
+  <div class="badge">⚡ Python Automation</div>
+  <h1>Email Automation Tool</h1>
+  <p class="subtitle">Send 500+ personalized emails from an Excel list — automatically, with names, companies & custom messages.</p>
+
+  <div class="features">
+    <div class="feature">
+      <div class="icon">📊</div>
+      <div class="title">Excel / CSV Input</div>
+      <div class="desc">Read contacts from any spreadsheet</div>
+    </div>
+    <div class="feature">
+      <div class="icon">✉️</div>
+      <div class="title">Personalized</div>
+      <div class="desc">Custom name, company & message</div>
+    </div>
+    <div class="feature">
+      <div class="icon">🚀</div>
+      <div class="title">Bulk Sending</div>
+      <div class="desc">500+ emails with smart rate limits</div>
+    </div>
+    <div class="feature">
+      <div class="icon">📎</div>
+      <div class="title">Attachments</div>
+      <div class="desc">PDF, images & HTML emails</div>
+    </div>
+  </div>
+
+  <div class="tech">
+    <span>Python</span>
+    <span>Pandas</span>
+    <span>SMTP</span>
+    <span>Automation</span>
+  </div>
+</body>
+</html>
